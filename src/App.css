@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, sans-serif;
+  background-color: #f4f7f6;
+  color: #333;
+}
+
+.main-content {
+  min-height: calc(100vh - 160px);
+}

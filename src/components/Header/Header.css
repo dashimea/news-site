@@ -1,0 +1,36 @@
+.header {
+    background-color: #a8a8a8b0;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  
+  .header__container {
+    max-width: 1000px; 
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+  }
+  
+  .header__logo {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #333;
+  }
+  
+  .header__link {
+    text-decoration: none;
+    color: #666;
+    margin-left: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: 0.2s;
+  }
+  
+  .header__link:hover {
+    color: #000000; 
+  }
